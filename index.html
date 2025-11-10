@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>KBÜ Not Hesaplayıcı</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>KBÜ Not Hesaplayıcı</h1>
+
+  <form id="form">
+    <label>Vize: <input type="number" id="vize" /></label>
+    <label>Yıl İçi (opsiyonel): <input type="number" id="yilici" /></label>
+    <label>Final: <input type="number" id="final" /></label>
+    <label>Bütünleme (opsiyonel): <input type="number" id="but" /></label>
+    <label><input type="checkbox" id="devamsiz" /> Devamsızım</label>
+    <label>Sınava girdiniz mi?
+      <select id="sinavaGirdi">
+        <option value="evet">Evet</option>
+        <option value="hayir">Hayır</option>
+      </select>
+    </label>
+    <button type="submit">Hesapla</button>
+    <button type="button" id="sifirla">Sıfırla</button>
+  </form>
+
+  <div id="sonuc"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
